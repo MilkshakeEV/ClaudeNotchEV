@@ -73,7 +73,7 @@ and Launch at Login, moves the app to the Bin and quits. Claude, Claude Code and
 For 64-bit Windows 10 and 11 on Intel or AMD processors. Nothing else has to be installed first.
 
 ## Install
-1. Open **ClaudeNotchEV.exe** (from the Download button).
+1. Open **ClaudeNotchEV-Installer.exe** (from the Download button).
 2. The file isn't signed, so Windows may show *Windows protected your PC*. Click **More info**, then
    **Run anyway**.
 3. Windows asks whether to allow changes: click **Yes**. It needs an administrator's OK because the app goes
