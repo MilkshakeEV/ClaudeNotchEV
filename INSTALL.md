@@ -65,23 +65,26 @@ reopens. Everything is replaced, including the icon; your settings and permissio
 once and drag the app into Applications to replace the old one.)
 
 ## Removing it
-Quit ClaudeNotchEV from its menu bar icon. If you installed the Claude Code hooks, remove them
-first in **Settings → Sources → Remove Hooks…**. Then drag the app from Applications to the Bin.
+Open **Settings → About** and click **Uninstall ClaudeNotchEV…** at the bottom. It takes the hooks out of
+Claude Code's settings (a backup is saved first), removes the app's own settings, its Accessibility permission
+and Launch at Login, moves the app to the Bin and quits. Claude, Claude Code and your login aren't touched.
 
 # Windows
 For 64-bit Windows 10 and 11 on Intel or AMD processors. Nothing else has to be installed first.
 
 ## Install
-1. Open **ClaudeNotchEV-Windows.exe** (from the Download button).
+1. Open **ClaudeNotchEV-Installer.exe** (from the Download button).
 2. The file isn't signed, so Windows may show *Windows protected your PC*. Click **More info**, then
    **Run anyway**.
-3. Open **Settings → Setup** and click **Install**. It copies the app to your own programs folder,
-   adds it to the Start menu and continues from there. No administrator rights needed. You can delete the
-   downloaded file afterwards.
+3. Windows asks whether to allow changes: click **Yes**. It needs an administrator's OK because the app goes
+   where programs normally go, `C:\Program Files\ClaudeNotchEV`.
+4. Click **Next**, **Install**, then **Finish**. The app opens, and it's in the Start menu. You can delete the
+   downloaded file.
+
+If you already have the very first Windows version, the installer replaces it and keeps your settings.
 
 ## Set it up
-The same **Setup** page has the other steps, each with a button and a tick when it's done: start with
-Windows, install the Claude Code hooks (your `settings.json` is backed up first), sign Claude Code in,
+**Settings → Setup** has the steps, each with a button and a tick when it's done: start with Windows, install the Claude Code hooks (your `settings.json` is backed up first), sign Claude Code in,
 turn on plan usage, and detect Claude Chat replies.
 
 - **Sign Claude Code in:** open a terminal, type `claude` and press Enter, then type `/login` exactly
@@ -92,10 +95,10 @@ turn on plan usage, and detect Claude Chat replies.
 Then **move the pointer onto the tab** at the edge of your screen to see the details.
 
 ## Updating
-**Settings → About → Check for Updates**, then **Install and Relaunch** if there's a newer version.
+**Settings → About → Check for Updates**, then **Install and Relaunch** if there's a newer version. Windows
+asks for your OK again.
 
 ## Removing it
-1. If you installed the hooks: **Settings → Sources → Remove Hooks…**.
-2. Turn off **Start with Windows** in **Settings → General**, then click **Quit ClaudeNotchEV** there.
-3. Delete the folders `%LOCALAPPDATA%\Programs\ClaudeNotchEV` and `%LOCALAPPDATA%\ClaudeNotchEV`, and
-   ClaudeNotchEV in the Start menu.
+Open **Settings → About** and click **Uninstall ClaudeNotchEV…** at the bottom, or use Windows' own
+**Settings → Apps → Installed apps**. Both take the hooks out of Claude Code's settings and remove the app and
+its settings.

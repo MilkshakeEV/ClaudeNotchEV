@@ -9,10 +9,10 @@
 <h3 align="center">
   <a href="https://github.com/MilkshakeEV/ClaudeNotchEV/releases/latest/download/ClaudeNotchEV.dmg">⬇︎ Download for Mac</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/MilkshakeEV/ClaudeNotchEV/releases/latest/download/ClaudeNotchEV-Windows.exe">⬇︎ Download for Windows</a>
+  <a href="https://github.com/MilkshakeEV/ClaudeNotchEV/releases/latest/download/ClaudeNotchEV-Installer.exe">⬇︎ Download for Windows</a>
 </h3>
 
-<p align="center"><a href="https://github.com/MilkshakeEV/ClaudeNotchEV/releases/latest/download/ClaudeNotchEV.dmg">ClaudeNotchEV.dmg</a> · <a href="https://github.com/MilkshakeEV/ClaudeNotchEV/releases/latest/download/ClaudeNotchEV-Windows.exe">ClaudeNotchEV-Windows.exe</a> · always the newest version</p>
+<p align="center"><a href="https://github.com/MilkshakeEV/ClaudeNotchEV/releases/latest/download/ClaudeNotchEV.dmg">ClaudeNotchEV.dmg</a> · <a href="https://github.com/MilkshakeEV/ClaudeNotchEV/releases/latest/download/ClaudeNotchEV-Installer.exe">ClaudeNotchEV-Installer.exe</a> · always the newest version</p>
 
 <p align="center">
   <img src="screenshot.png" width="294" alt="The ClaudeNotchEV panel: Claude Chat replying, two Claude Code sessions, and the plan's current session and weekly usage">
@@ -43,10 +43,11 @@ More detail, including what to do if the Open Anyway button doesn't appear: [INS
 The Windows version is new: it passes its automatic tests, but hasn't been tried on everyday PCs yet, so
 you may find a rough edge.
 
-1. Download **ClaudeNotchEV-Windows.exe** with the button above and open it.
+1. Download **ClaudeNotchEV-Installer.exe** with the button above and open it.
 2. It isn't signed, so Windows may say it protected your PC: click **More info**, then **Run anyway**.
-3. In **Settings → Setup**, click **Install**, then follow the rest of the checklist. No
-   administrator rights needed, and you can delete the downloaded file afterwards.
+3. Click **Yes** when Windows asks to allow changes, then **Next** and **Install**. The app goes into
+   Program Files and the Start menu. You can delete the downloaded file afterwards.
+4. Open **Settings → Setup** and follow the checklist.
 
 More detail: [INSTALL.md](INSTALL.md#windows).
 
@@ -68,6 +69,14 @@ Open **Settings → About** and click **Check for Updates**. If there's a newer 
 on a Mac its signature), replaces itself and reopens. Everything is replaced, including the icon, and your
 settings are kept. (If your version has no Install and Relaunch button yet, download the DMG once
 and drag the app into Applications instead.)
+
+On Windows, the very first version can't install this one by itself: download the installer above once. It
+replaces the old copy and keeps your settings.
+
+## Uninstall
+
+Open **Settings → About** and click **Uninstall ClaudeNotchEV…** at the bottom. It removes the app, its
+settings and its Claude Code hooks. On Windows you can also use **Settings → Apps**.
 
 ## Privacy
 
