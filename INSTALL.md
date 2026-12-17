@@ -2,7 +2,7 @@
 
 ClaudeNotchEV puts a thin tab on the edge of your screen that shows what Claude Chat and Claude
 Code are doing, and your Claude usage. It runs on any Mac (Apple silicon or Intel) with macOS 14
-Sonoma or newer, with or without a notch.
+Sonoma or newer, with or without a notch, and on Windows 10 and 11: see [Windows](#windows) below.
 
 ## 1. Install
 1. Open **ClaudeNotchEV.dmg** (from the Download button on the releases page).
@@ -67,3 +67,35 @@ once and drag the app into Applications to replace the old one.)
 ## Removing it
 Quit ClaudeNotchEV from its menu bar icon. If you installed the Claude Code hooks, remove them
 first in **Settings → Sources → Remove Hooks…**. Then drag the app from Applications to the Bin.
+
+# Windows
+For 64-bit Windows 10 and 11 on Intel or AMD processors. Nothing else has to be installed first.
+
+## Install
+1. Open **ClaudeNotchEV-Windows.exe** (from the Download button).
+2. The file isn't signed, so Windows may show *Windows protected your PC*. Click **More info**, then
+   **Run anyway**.
+3. Open **Settings → Setup** and click **Install**. It copies the app to your own programs folder,
+   adds it to the Start menu and continues from there. No administrator rights needed. You can delete the
+   downloaded file afterwards.
+
+## Set it up
+The same **Setup** page has the other steps, each with a button and a tick when it's done: start with
+Windows, install the Claude Code hooks (your `settings.json` is backed up first), sign Claude Code in,
+turn on plan usage, and detect Claude Chat replies.
+
+- **Sign Claude Code in:** open a terminal, type `claude` and press Enter, then type `/login` exactly
+  (with the slash) and press Enter. Choose "Claude account with subscription".
+- **Sessions that were already open** when you installed the hooks: restart them once.
+- Claude Code running inside **WSL** isn't seen.
+
+Then **move the pointer onto the tab** at the edge of your screen to see the details.
+
+## Updating
+**Settings → About → Check for Updates**, then **Install and Relaunch** if there's a newer version.
+
+## Removing it
+1. If you installed the hooks: **Settings → Sources → Remove Hooks…**.
+2. Turn off **Start with Windows** in **Settings → General**, then click **Quit ClaudeNotchEV** there.
+3. Delete the folders `%LOCALAPPDATA%\Programs\ClaudeNotchEV` and `%LOCALAPPDATA%\ClaudeNotchEV`, and
+   ClaudeNotchEV in the Start menu.

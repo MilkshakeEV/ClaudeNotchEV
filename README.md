@@ -7,10 +7,12 @@
 <p align="center">A thin tab on the edge of your screen that shows what Claude is doing, and how much of your plan you've used.</p>
 
 <h3 align="center">
-  <a href="https://github.com/MilkshakeEV/ClaudeNotchEV/releases/latest/download/ClaudeNotchEV.dmg">⬇︎ Download ClaudeNotchEV</a>
+  <a href="https://github.com/MilkshakeEV/ClaudeNotchEV/releases/latest/download/ClaudeNotchEV.dmg">⬇︎ Download for Mac</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/MilkshakeEV/ClaudeNotchEV/releases/latest/download/ClaudeNotchEV-Windows.exe">⬇︎ Download for Windows</a>
 </h3>
 
-<p align="center"><a href="https://github.com/MilkshakeEV/ClaudeNotchEV/releases/latest/download/ClaudeNotchEV.dmg">ClaudeNotchEV.dmg</a> · always the newest version</p>
+<p align="center"><a href="https://github.com/MilkshakeEV/ClaudeNotchEV/releases/latest/download/ClaudeNotchEV.dmg">ClaudeNotchEV.dmg</a> · <a href="https://github.com/MilkshakeEV/ClaudeNotchEV/releases/latest/download/ClaudeNotchEV-Windows.exe">ClaudeNotchEV-Windows.exe</a> · always the newest version</p>
 
 <p align="center">
   <img src="screenshot.png" width="294" alt="The ClaudeNotchEV panel: Claude Chat replying, two Claude Code sessions, and the plan's current session and weekly usage">
@@ -18,11 +20,11 @@
 
 ## Requirements
 
-- Any Mac, Apple silicon or Intel, with or without a notch
-- macOS 14 Sonoma or newer
+- **Mac:** any Mac, Apple silicon or Intel, with or without a notch, on macOS 14 Sonoma or newer
+- **Windows:** Windows 10 or 11, 64-bit (Intel or AMD)
 - For the Claude sources: the Claude desktop app and/or Claude Code (each is optional)
 
-## Install
+## Install on a Mac
 
 1. Download **ClaudeNotchEV.dmg** with the button above and open it.
 2. Drag **ClaudeNotchEV** onto the **Applications** folder.
@@ -36,6 +38,18 @@
 
 More detail, including what to do if the Open Anyway button doesn't appear: [INSTALL.md](INSTALL.md).
 
+## Install on Windows
+
+The Windows version is new: it passes its automatic tests, but hasn't been tried on everyday PCs yet, so
+you may find a rough edge.
+
+1. Download **ClaudeNotchEV-Windows.exe** with the button above and open it.
+2. It isn't signed, so Windows may say it protected your PC: click **More info**, then **Run anyway**.
+3. In **Settings → Setup**, click **Install**, then follow the rest of the checklist. No
+   administrator rights needed, and you can delete the downloaded file afterwards.
+
+More detail: [INSTALL.md](INSTALL.md#windows).
+
 ## What it shows
 
 Move the pointer onto the tab and it grows into a small panel:
@@ -45,19 +59,19 @@ Move the pointer onto the tab and it grows into a small panel:
 - **CURRENT SESSION** (blue) and **WEEKLY** (green): your plan's usage, shared across Chat, Code
   and Browser, and optionally Claude Code's own token counts.
 
-Anything that's a guess is tagged **Estimated**. Sources the app can't observe on your Mac stay hidden.
+Anything that's a guess is tagged **Estimated**. Sources the app can't observe on your computer stay hidden.
 
 ## Updates
 
 Open **Settings → About** and click **Check for Updates**. If there's a newer version, click
-**Install and Relaunch**: the app downloads it from this page's releases, checks its checksum and
-signature, replaces itself and reopens. Everything is replaced, including the icon, and your
+**Install and Relaunch**: the app downloads it from this page's releases, checks its checksum (and
+on a Mac its signature), replaces itself and reopens. Everything is replaced, including the icon, and your
 settings are kept. (If your version has no Install and Relaunch button yet, download the DMG once
 and drag the app into Applications instead.)
 
 ## Privacy
 
-No accounts, no tracking. Nothing leaves your Mac except **Check for Updates** (asks GitHub for
+No accounts, no tracking. Nothing leaves your computer except **Check for Updates** (asks GitHub for
 the latest release, and downloads it if you click Install, only when you click) and **plan usage**, if you turn it on (asks Claude's
 usage service with your own Claude Code login). Your messages are never read.
 
